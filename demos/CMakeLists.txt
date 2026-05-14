@@ -24,3 +24,7 @@ target_link_libraries(demo_weighted_kmeans PRIVATE faiss)
 
 add_executable(demo_residual_quantizer EXCLUDE_FROM_ALL demo_residual_quantizer.cpp)
 target_link_libraries(demo_residual_quantizer PRIVATE faiss)
+
+add_executable(demo_mutable EXCLUDE_FROM_ALL demo_mutable.cpp)
+target_link_libraries(demo_mutable PRIVATE faiss)
+target_include_directories(demo_mutable PRIVATE ${CMAKE_SOURCE_DIR})

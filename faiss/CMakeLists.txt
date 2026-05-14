@@ -24,6 +24,7 @@ set(FAISS_SRC
   IndexIVF.cpp
   IndexIVFAdditiveQuantizer.cpp
   IndexIVFFlat.cpp
+  IndexIVFMutable.cpp
   IndexIVFPQ.cpp
   IndexIVFFastScan.cpp
   IndexIVFAdditiveQuantizerFastScan.cpp
@@ -108,6 +109,7 @@ set(FAISS_HEADERS
   IndexIVF.h
   IndexIVFAdditiveQuantizer.h
   IndexIVFFlat.h
+  IndexIVFMutable.h
   IndexIVFPQ.h
   IndexIVFFastScan.h
   IndexIVFAdditiveQuantizerFastScan.h
